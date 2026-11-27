@@ -1,14 +1,28 @@
 package com.streetcar.api.dashboard;
 
-import com.fasterxml.jackson.databind.JsonNode;
-import com.fasterxml.jackson.databind.ObjectMapper;
-import javax.swing.*;
-import javax.swing.border.EmptyBorder;
-import java.awt.*;
+import java.awt.BorderLayout;
+import java.awt.Color;
+import java.awt.Dimension;
+import java.awt.Font;
+import java.awt.Graphics;
+import java.awt.Graphics2D;
+import java.awt.GridLayout;
+import java.awt.RenderingHints;
 import java.io.File;
 import java.math.BigDecimal;
 import java.text.NumberFormat;
 import java.util.Locale;
+
+import javax.swing.JFrame;
+import javax.swing.JLabel;
+import javax.swing.JPanel;
+import javax.swing.JScrollPane;
+import javax.swing.JTextArea;
+import javax.swing.SwingUtilities;
+import javax.swing.border.EmptyBorder;
+
+import com.fasterxml.jackson.databind.JsonNode;
+import com.fasterxml.jackson.databind.ObjectMapper;
 
 /** Dashboard desktop Swing em Java. Lê a exportação JSON produzida pelo app/API. */
 public class DashboardApp {
@@ -18,7 +32,8 @@ public class DashboardApp {
     private static final NumberFormat MONEY = NumberFormat.getCurrencyInstance(new Locale("pt", "BR"));
 
     public static void main(String[] args) throws Exception {
-        File file = args.length > 0 ? new File(args[0]) : new File("dashboard/exportacao.json");
+        String caminho = System.getenv("STREETCAR_EXPORTACAO");
+File file = new File(caminho != null ? caminho : "dashboard/exportacao.json");
         JsonNode data = new ObjectMapper().readTree(file);
         SwingUtilities.invokeLater(() -> showDashboard(data, file));
     }

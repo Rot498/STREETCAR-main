@@ -1,10 +1,164 @@
 {
-  "generatedAt": "EXEMPLO-NAO-REPRESENTA-DADOS-REAIS",
+  "generatedAt": "2026-11-27T01:21:01.578782400Z",
   "veiculos": [
-    { "id": 1, "nome": "Veículo exemplo", "disponivel": true }
+    {
+      "id": 1,
+      "nome": "Honda Civic",
+      "categoria": "Sedan",
+      "ano": 2022,
+      "precoDia": 180,
+      "imagem": "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800",
+      "descricao": "Honda Civic com design moderno, conforto e tecnologia.",
+      "disponivel": true,
+      "status": "ALUGADO",
+      "lugares": 5,
+      "cambio": "Automático",
+      "combustivel": "Flex",
+      "arCondicionado": true
+    },
+    {
+      "id": 2,
+      "nome": "Toyota Corolla",
+      "categoria": "Sedan",
+      "ano": 2023,
+      "precoDia": 200,
+      "imagem": "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=800",
+      "descricao": "Toyota Corolla confortável e econômico.",
+      "disponivel": true,
+      "status": "RESERVADO",
+      "lugares": 5,
+      "cambio": "Automático",
+      "combustivel": "Flex",
+      "arCondicionado": true
+    },
+    {
+      "id": 3,
+      "nome": "Volkswagen Gol",
+      "categoria": "Hatch",
+      "ano": 2021,
+      "precoDia": 120,
+      "imagem": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=800",
+      "descricao": "Compacto e econômico para deslocamentos urbanos.",
+      "disponivel": true,
+      "status": "DISPONIVEL",
+      "lugares": 5,
+      "cambio": "Manual",
+      "combustivel": "Flex",
+      "arCondicionado": true
+    },
+    {
+      "id": 4,
+      "nome": "Jeep Compass",
+      "categoria": "SUV",
+      "ano": 2024,
+      "precoDia": 250,
+      "imagem": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=800",
+      "descricao": "SUV espaçoso e confortável para viagens.",
+      "disponivel": true,
+      "status": "RESERVADO",
+      "lugares": 5,
+      "cambio": "Automático",
+      "combustivel": "Flex",
+      "arCondicionado": true
+    },
+    {
+      "id": 5,
+      "nome": "astra",
+      "categoria": "Sedan",
+      "ano": 2002,
+      "precoDia": 170,
+      "imagem": "",
+      "descricao": "",
+      "disponivel": true,
+      "status": "DISPONIVEL",
+      "lugares": 5,
+      "cambio": "manual",
+      "combustivel": "gasolina",
+      "arCondicionado": false
+    }
   ],
-  "usuarios": [],
+  "usuarios": [
+    {
+      "id": 2,
+      "perfil": "CLIENTE",
+      "ativo": true
+    }
+  ],
   "reservas": [
-    { "id": 1001, "status": "AGUARDANDO_PAGAMENTO", "total": 360.00, "items": [{ "nome": "Veículo exemplo", "dias": 2 }] }
+    {
+      "id": 1,
+      "status": "ALUGADO",
+      "statusVeiculo": "ALUGADO",
+      "tipoContratacao": "ALUGAR",
+      "tipo": "LOCAÇÃO",
+      "demonstracao": true,
+      "total": 180,
+      "createdAt": "2026-11-26T20:30:10.833001",
+      "data": "2026-11-26",
+      "items": [
+        {
+          "id": 1,
+          "vehicleId": 1,
+          "nome": "Honda Civic",
+          "categoria": "Sedan",
+          "precoDia": 180,
+          "dias": 1,
+          "dataInicio": "2026-11-26",
+          "dataFim": "2026-11-27",
+          "imagem": "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800",
+          "statusVeiculo": "ALUGADO"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "status": "RESERVADO",
+      "statusVeiculo": "RESERVADO",
+      "tipoContratacao": "RESERVAR",
+      "tipo": "RESERVA",
+      "demonstracao": false,
+      "total": 200,
+      "createdAt": "2026-11-26T20:30:37.46454",
+      "data": "2026-11-26",
+      "items": [
+        {
+          "id": 2,
+          "vehicleId": 2,
+          "nome": "Toyota Corolla",
+          "categoria": "Sedan",
+          "precoDia": 200,
+          "dias": 1,
+          "dataInicio": "2026-11-26",
+          "dataFim": "2026-11-27",
+          "imagem": "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=800",
+          "statusVeiculo": "RESERVADO"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "status": "AGUARDANDO_PAGAMENTO",
+      "statusVeiculo": "RESERVADO",
+      "tipoContratacao": "ALUGAR",
+      "tipo": "LOCAÇÃO",
+      "demonstracao": false,
+      "total": 250,
+      "createdAt": "2026-11-26T20:31:18.436578",
+      "data": "2026-11-26",
+      "items": [
+        {
+          "id": 4,
+          "vehicleId": 4,
+          "nome": "Jeep Compass",
+          "categoria": "SUV",
+          "precoDia": 250,
+          "dias": 1,
+          "dataInicio": "2026-11-26",
+          "dataFim": "2026-11-27",
+          "imagem": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=800",
+          "statusVeiculo": "RESERVADO"
+        }
+      ]
+    }
   ]
 }
