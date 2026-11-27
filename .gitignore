@@ -1,0 +1,11 @@
+node_modules/
+.expo/
+.env
+.env.*
+!.env.example
+backend/target/
+backend/data/*
+!backend/data/.gitkeep
+dashboard/exportacao.json
+*.log
+.DS_Store

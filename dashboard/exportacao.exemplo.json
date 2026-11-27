@@ -1,0 +1,10 @@
+{
+  "generatedAt": "EXEMPLO-NAO-REPRESENTA-DADOS-REAIS",
+  "veiculos": [
+    { "id": 1, "nome": "Veículo exemplo", "disponivel": true }
+  ],
+  "usuarios": [],
+  "reservas": [
+    { "id": 1001, "status": "AGUARDANDO_PAGAMENTO", "total": 360.00, "items": [{ "nome": "Veículo exemplo", "dias": 2 }] }
+  ]
+}
